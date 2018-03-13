@@ -61,22 +61,22 @@ There are more options that you can customize when training markers (such as siz
       --version: Print artoolkitX version and exit.
       -loglevel=l: Set the log level to l, where l is one of DEBUG INFO WARN ERROR.
       -h -help --help: show this message
-##Marker Customizations
 
-###Changing Marker Border Width
-The border width can be set at runtime. See the documentation for [arSetPattRatio][arsetpattratio].
+## Marker Customizations
 
-###Changing Marker Pattern Size
-As of ARToolKit v5.3, the marker's pattern size (the number of pixels sampled for the pattern) can be changed at runtime. By default it is 16x16 pixels, and if you wish to maintain compatibility with previous versions, it is recommended to retain this setting. If you wish to change the size this is done during AR setup by using parameters to the arPattCreateHandle2 function.
+### Changing Marker Border Width
+The border width can be set at runtime. See the documentation for `arSetPattRatio`.
+
+### Changing Marker Pattern Size
+The marker's pattern size (the number of pixels sampled for the pattern) can be changed at runtime. By default it is 16x16 pixels, and if you wish to maintain compatibility with previous versions, it is recommended to retain this setting. If you wish to change the size this is done during AR setup by using parameters to the `arPattCreateHandle2` function.
 
 ### Using Really Large Square Markers
-If using large images, you may want to edit `#define`s `AR_SQUARE_MAX`, `AR_CHAIN_MAX`, and `AR_PATT_NUM_MAX` in config.h. These influence memory use so are usually set to a conservative minimum.
+If using large images, you may want to edit the definitions of the values for `AR_SQUARE_MAX`, `AR_CHAIN_MAX`, and `AR_PATT_NUM_MAX` (in `Source/ARX/AR/include/ARX/AR/config.h.in), and recompile artoolkitX. These influence memory use so are usually set to a conservative minimum.
 
-##Tips for Best Results
+### Tips for Best Results
 - The markers will work best if they're trained on the same camera that is used for the actual application. The camera should be [accurately calibrated][config_camera_calibration] prior to running mk_patt.
 - Don't forget that markers can be color. Adding color to markers can enhance the AR application.
-- A common mistake is to try and use markers with too much fine detail in the pattern. By default, ARToolKit samples the pattern at only a resolution of 16x16 pixels, so if you're getting markers mistaken for each other or not recognized, check whether your markers appear similar to each other when the pattern graphic is scaled down to a 16x16 pixel image.
-
+- A common mistake is to try and use markers with too much fine detail in the pattern. By default, artoolkitX samples the pattern at only a resolution of 16x16 pixels, so if you're getting markers mistaken for each other or not recognized, check whether your markers appear similar to each other when the pattern graphic is scaled down to a 16x16 pixel image. 
 
 # Creating 2D-barcode (matrix) square markers
 
