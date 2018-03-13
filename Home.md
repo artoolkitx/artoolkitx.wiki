@@ -2,6 +2,7 @@
 * [[Introduction to artoolkitX]]
 * [[System requirements]]
 * [[artoolkitX Quick Start]]
+* [[artoolkitX License Terms]]
 
 # Developing an application using artoolkitX
 ## artoolkitX application programming interfaces (APIs)
