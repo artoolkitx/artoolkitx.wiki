@@ -1,0 +1,1 @@
+![](images/artoolkitX architecture.png)
