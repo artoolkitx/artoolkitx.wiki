@@ -22,26 +22,16 @@ A new marker can be designed and created by editing the marker template image fi
 
 The area inside the border can be color, white on black or black on white, and it can extend into the border region. Remember that if part of the image falls inside the border, it will be ignored by artoolkitX though - and also be sure not to extend too far into the border, or else artoolkitX might not recognize the marker at all when its at a very oblique angle to the camera.
 
-### Using mk_patt
-mk_patt is an easy to use utility for training new markers. Open a command-line session window (on macOS / Linux, open a Terminal window, on Windows, choose "Run" from the Start menu, type "cmd").
-On Linux / macOS, type:
-<pre>
-    ./artoolkitx_mk_patt
-</pre>
-On Windows, type:
-<pre>
-    artoolkitx_mk_patt.exe
-</pre>
+## Generating a pattern file using mk_patt
+`mk_patt` is an easy to use utility for training new markers. Open a command-line session window (on macOS / Linux, open a Terminal window, on Windows, choose "Run" from the Start menu, type "cmd").
+On Linux / macOS, type `./artoolkitx_mk_patt`. On Windows, type `artoolkitx_mk_patt.exe`
 
 You will see some output in your terminal, and a live camera window:
 ![mk_patt][mk_patt]
 
 Point the camera directly at your marker. Try to align the camera so that the marker appears square on the screen and fills the camera's view. If artoolkitX has identified the marker, it will outline it with red lines.
 
-Rotate the marker so that the corner of the square with the line extending into the middle is at the top-left corner of your marker, then press the left mouse button (for left-handed mouse users, this may be the configured primary mouse button). The image will be captured, and in your terminal window you will see the prompt:
-<pre>
-Enter filename:
-</pre>
+Rotate the marker so that the corner of the square with the line extending into the middle is at the top-left corner of your marker, then press the left mouse button (for left-handed mouse users, this may be the configured primary mouse button). The image will be captured, and in your terminal window you will see the prompt `Enter filename:`
 
 Type a filename for your pattern. By convention, this is a a unique pattern name ending with ".patt", and press return. If you don't want to save it, just press return to restart the video. That's it! You can train more patterns, or press [esc] to exit the program.
 
@@ -71,6 +61,22 @@ There are more options that you can customize when training markers (such as siz
       --version: Print artoolkitX version and exit.
       -loglevel=l: Set the log level to l, where l is one of DEBUG INFO WARN ERROR.
       -h -help --help: show this message
+##Marker Customizations
+
+###Changing Marker Border Width
+The border width can be set at runtime. See the documentation for [arSetPattRatio][arsetpattratio].
+
+###Changing Marker Pattern Size
+As of ARToolKit v5.3, the marker's pattern size (the number of pixels sampled for the pattern) can be changed at runtime. By default it is 16x16 pixels, and if you wish to maintain compatibility with previous versions, it is recommended to retain this setting. If you wish to change the size this is done during AR setup by using parameters to the arPattCreateHandle2 function.
+
+### Using Really Large Square Markers
+If using large images, you may want to edit `#define`s `AR_SQUARE_MAX`, `AR_CHAIN_MAX`, and `AR_PATT_NUM_MAX` in config.h. These influence memory use so are usually set to a conservative minimum.
+
+##Tips for Best Results
+- The markers will work best if they're trained on the same camera that is used for the actual application. The camera should be [accurately calibrated][config_camera_calibration] prior to running mk_patt.
+- Don't forget that markers can be color. Adding color to markers can enhance the AR application.
+- A common mistake is to try and use markers with too much fine detail in the pattern. By default, ARToolKit samples the pattern at only a resolution of 16x16 pixels, so if you're getting markers mistaken for each other or not recognized, check whether your markers appear similar to each other when the pattern graphic is scaled down to a 16x16 pixel image.
+
 
 # Creating 2D-barcode (matrix) square markers
 
