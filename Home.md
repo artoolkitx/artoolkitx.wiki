@@ -23,7 +23,11 @@
 - [[Overview | Architecture overview]]
 - [[Android connection points | Android connection points]]
 
-# Using the artoolkitX utilities
+# artoolkitX development tasks]]
+- [[Creating and using square pictorial markers]]
+- [[Creating and using square barcode markers]]
+- [[Creating and using NFT markers]]
+- [[Using the artoolkitX distributed camera calibration system]]
 
 # Building artoolkitX from source
 * [[The artoolkitX build system]]
