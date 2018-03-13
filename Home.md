@@ -23,7 +23,7 @@
 - [[Overview | Architecture overview]]
 - [[Android connection points | Android connection points]]
 
-# artoolkitX development tasks]]
+# artoolkitX development tasks
 - [[Creating and using square pictorial markers]]
 - [[Creating and using square barcode markers]]
 - [[Creating and using NFT markers]]
