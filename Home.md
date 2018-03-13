@@ -1,13 +1,29 @@
-The following topics are available:
-
+# Introduction
 * [[Introduction to artoolkitX]]
-* [[artoolkitX features]]
-* [[Building artoolkitX]]
-  * [[Building on macOS]]
-  * [[Building on Windows]]
-  * [[Building on Linux]]
+* [[System requirements]]
+* [[artoolkitX Quick Start]]
 
-Reference documentation:
-* [artoolkitX C API reference](https://artoolkitx.github.io/artoolkitx/doc/apiref/masterTOC.html)
-* [artoolkitX C++ API reference](https://artoolkitx.github.io/artoolkitx/doc/apiref-ARWrapper/html/index.html)
+# Developing an application using artoolkitX
+## artoolkitX application programming interfaces (APIs)
+* [[artoolkitX API overview]]
+* [[artoolkitX C/C++ API reference|http://artoolkitx.github.io/artoolkitx/Documentation/APIReference/ARX/]]
+* [[artoolkitX Java API]]
+* [[artoolkitX Java API reference|http://artoolkitx.github.io/artoolkitx/Documentation/APIReference/ARXJ/]]
 * [[artoolkitX video module configuration reference]]
+
+## Setting up the build environment for application development
+* [[Setting up for developing an artoolkitX for Android app]]
+* [[Setting up for developing an artoolkitX for iOS app]]
+* [[Setting up for developing an artoolkitX for macOS app]]
+* [[Setting up for developing an artoolkitX for Linux app]]
+* [[Setting up for developing an artoolkitX for Windows app]]
+
+# The artoolkitX architecture
+- [[Overview | Architecture overview]]
+- [[Android connection points | Android connection points]]
+
+# Using the artoolkitX utilities
+
+# Building artoolkitX from source
+* [[The artoolkitX build system]]
+
