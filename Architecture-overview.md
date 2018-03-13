@@ -1,1 +1,1 @@
-![](images/artoolkitX architecture.png)
+![](images/artoolkitX%20architecture.png)
