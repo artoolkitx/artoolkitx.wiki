@@ -1,0 +1,4 @@
+# libjpeg
+# libcurl
+# OpenCV
+## iOS
