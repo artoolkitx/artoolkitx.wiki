@@ -27,8 +27,8 @@
 - [[Creating and using square pictorial markers]]
 - [[Creating and using square barcode markers]]
 - [[Creating and using NFT markers]]
+- [[Creating and using 2D Tracker]]
 - [[Using the artoolkitX distributed camera calibration system]]
 
 # Building artoolkitX from source
 * [[The artoolkitX build system]]
-
