@@ -6,11 +6,8 @@
 # Build OpenCV2.Framework without unused modules.
 
     git clone https://github.com/opencv/opencv
-
     cd opencv
-
     git checkout 3.4.0
-
     python ./platforms/ios/build_framework.py ios --dynamic --without dnn --without objdetect --without ml --without photo --without stitching --without videostab --without cudaarithm --without cudabgsegm --without cudacodec --without cudafeatures2d --without cudafilters --without cudaimgproc --without cudalegacy --without cudaobjdetect --without cudaoptflow --without cudastereo --without cudawarping --without cudev --without viz --without superres --without objectdetect
     
 # Remove iOS simulator architectures from fat binary.
