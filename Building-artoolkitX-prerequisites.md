@@ -3,7 +3,10 @@
 # OpenCV
 ## iOS
 
-    # Remove iOS simulator architectures from fat binary.
+# Build OpenCV2.Framework without unused modules.
+    python ./platforms/ios/build_framework.py ios --dynamic --without dnn --without objdetect --without ml --without photo --without stitching --without videostab --without cudaarithm --without cudabgsegm --without cudacodec --without cudafeatures2d --without cudafilters --without cudaimgproc --without cudalegacy --without cudaobjdetect --without cudaoptflow --without cudastereo --without cudawarping --without cudev --without viz --without superres --without objectdetect
+    
+# Remove iOS simulator architectures from fat binary.
     mv ios/opencv2.framework/opencv2 .
     lipo opencv2 -remove i386 -remove x86_64 -output ios/opencv2.framework/opencv2
     rm opencv2
