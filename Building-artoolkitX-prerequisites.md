@@ -13,7 +13,7 @@
     cd build-linux
     cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=OFF -DBUILD_JAVA=OFF -DBUILD_SHARED_LIBS=OFF
     make
-    make install DESTDIR=installed
+    make install DESTDIR=${PWD}/installed
 
 ## macOS
 
