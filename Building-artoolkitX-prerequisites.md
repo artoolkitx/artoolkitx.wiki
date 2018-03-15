@@ -2,6 +2,18 @@
 # libcurl
 # OpenCV
 
+These are the OpenCV libraries required:
+
+    opencv_calib3d
+    opencv_core
+    opencv_features2d
+    opencv_flann
+    opencv_highgui
+    opencv_imgcodecs
+    opencv_imgproc
+    opencv_video
+    opencv_videoio
+
 ## Linux
 
     sudo apt-get install build-essential
