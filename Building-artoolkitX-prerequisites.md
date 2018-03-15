@@ -15,14 +15,22 @@
     make
     make install DESTDIR=installed
 
+## macOS
+
+    git clone https://github.com/opencv/opencv
+    cd opencv
+    # Build opencv2.framework into build-macos.
+    python ./platforms/macos/build_framework.py build-osx
+
 ## iOS
+
+We use OpenCV binaries from opencv.org. Alternately, a slightly smaller static framework can be built thus:
 
     git clone https://github.com/opencv/opencv
     cd opencv
     # Build opencv2.framework into build-ios without only the modules we require.
     python ./platforms/ios/build_framework.py \
         ios \
-        --dynamic \
         --without dnn \
         --without objdetect \
         --without ml \
