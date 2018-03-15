@@ -23,7 +23,7 @@ These are the OpenCV libraries required:
     cd opencv
     mkdir build-linux
     cd build-linux
-    cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=OFF -DBUILD_JAVA=OFF '-DCMAKE_INSTALL_RPATH="\$ORIGIN/../lib/"'
+    cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=OFF -DBUILD_JAVA=OFF '-DCMAKE_INSTALL_RPATH="$ORIGIN/../lib"'
     make
     make install DESTDIR=${PWD}/installed
 
