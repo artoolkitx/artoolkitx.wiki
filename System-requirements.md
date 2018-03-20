@@ -3,7 +3,7 @@
 artoolkitX v1.0 supports the following platforms:
 * iOS v8.0 and later
 * Android v5.0 and later
-* macOS v10.7 and later
+* macOS v10.9 and later
 * Linux v2.6 and later
 
 Supported architectures for each platform:
