@@ -12,7 +12,7 @@ Supported architectures for each platform:
 * Android: armeabi-v7a, x86, arm64-v8a, x86_64
 * macOS: x86_64
 * Linux: x86_64
-* Windos: x86_64
+* Windows: x86_64
 
 Recommended development environments:
 * iOS: Xcode 9.0 on macOS 10.13 or later
