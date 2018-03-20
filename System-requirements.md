@@ -19,6 +19,7 @@ Recommended development environments:
 * Android: Android Studio v3.0 with Android NDK r16 or later
 * macOS: Xcode 9.0 on macOS 10.13 or later
 * Linux: gcc 5.0 and later with libcpp 5.0 and later.
+* Windows: Microsoft Visual Studio 2017
 
 Required OS components to run a built artoolkitX application:
 * Linux (Debian-based systems): libjpeg8, libgl1-mesa-glx, libc6, libcurl3, libsqlite3-0, zlib1g, libudev1, libv4l-0, libdc1394-22, libgl1-mesa-dev, libc6-dev, libsdl2-dev
