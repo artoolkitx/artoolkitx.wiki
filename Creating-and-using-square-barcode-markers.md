@@ -15,10 +15,9 @@ The barcode type is set via the function [arSetMatrixCodeType][arSetMatrixCodeTy
 
 The following table sets out the available types, in order from most robust to least robust:
 
-| Matrix code type                     | Maximum number of markers  | Number of bit errors  | Number of bit errors  |
-|                                      |                            | that can be detected  | that can be corrected |
+| Matrix code type                     | Maximum number of markers  | Number of bit errors that can be detected  | Number of bit errors that can be corrected |
 | ------------------------------------ | -------------------------- | --------------------- | --------------------- |
-| AR\_MATRIX\_CODE\_5x5\_22\_7\_7      | 127                        | 6                     | 3                     |
+| AR\_MATRIX\_CODE\_5x5\_BCH\_22\_7\_7 | 127                        | 6                     | 3                     |
 | AR\_MATRIX\_CODE\_4x4\_BCH\_13\_5\_5 | 32                         | 4                     | 2                     |
 | AR\_MATRIX\_CODE\_5x5\_22\_12\_5     | 4095                       | 4                     | 2                     |
 | AR\_MATRIX\_CODE\_3x3\_HAMMING63     | 8                          | 2                     | 1                     |
@@ -32,4 +31,3 @@ The following table sets out the available types, in order from most robust to l
 For example, the first row tells us that a 2D-barcode marker with a 5x5 matrix of squares yields 127 rotationally unique patterns that are associated with predetermined identifiers (IDs), and can detect up to 6 bits errors and correct 3 bit errors in the ID code.
 
 In general, it is better to use the barcode type with the greatest possible Hamming distance, as this results in the lowest likelihood of one marker being misrecognized as a different marker.
-
