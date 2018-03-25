@@ -1,7 +1,7 @@
 # Introduction
 * [[Introduction to artoolkitX]]
 * [[System requirements]]
-* [[artoolkitX Quick Start]]
+* [artoolkitX Quick Start](https://github.com/artoolkitx/artoolkitx/blob/master/Quick%20start.md)
 * [[artoolkitX License Terms]]
 
 # Developing an application using artoolkitX
