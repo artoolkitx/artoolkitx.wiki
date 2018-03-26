@@ -31,3 +31,9 @@ The following table sets out the available types, in order from most robust to l
 For example, the first row tells us that a 2D-barcode marker with a 5x5 matrix of squares yields 127 rotationally unique patterns that are associated with predetermined identifiers (IDs), and can detect up to 6 bits errors and correct 3 bit errors in the ID code.
 
 In general, it is better to use the barcode type with the greatest possible Hamming distance, as this results in the lowest likelihood of one marker being misrecognized as a different marker.
+
+# Generating the images of the barcode markers
+
+An online marker generator allows complete customisation of barcode size, EDC type, and border width. It is available at http://au.gmented.com/app/marker/marker.php
+
+Pre-generated images of some of the 2D barcode marker types are included in the artoolkitX distribution in the folder `Documentation/Square marker pattern images`.
