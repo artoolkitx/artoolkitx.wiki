@@ -2,11 +2,11 @@ When you are developing in Android you will most likely use the Java-API to inte
 
 ![](images/android_overview.png)
 
-There are several classes and interfaces that you need to know of when you are developing on Android. These classes and interfaces are provided to you inside the ARXJ component (ARXJ.aar). The most important classes are ARRenderer and ARActivity. As you most likely know, in Android the Actvity class is used to control your apps livecycle and to create your app's different screens.
+There are several classes and interfaces that you need to know of when you are developing on Android. These classes and interfaces are provided to you inside the ARXJ component (ARXJ.aar). The most important classes are ARRenderer and ARActivity. As you most likely know, in Android the Actvity class is used to control your apps lifecycle and to create your app's different screens.
 
 ![](images/android_components.png)
 
-ARActivity is an abstract class in which artoolkitX handles the livecycles of an artoolkitX application. This also includes opening and instructing the camera stream. Your implementation of ARActivity can be fairly simple. You only need to provide the artoolkitX framework with a content view on which to render the camera stream and the augmented reality objects too and an instance of an ARRenderer implementation.
+ARActivity is an abstract class in which artoolkitX handles the lifecycle of an artoolkitX application. This also includes opening and controlling the camera stream. Your implementation of ARActivity can be fairly simple. You only need to provide the artoolkitX framework with a content view on which to render the camera stream and the augmented reality objects, and an instance of an ARRenderer implementation.
 
 ```
 /**
