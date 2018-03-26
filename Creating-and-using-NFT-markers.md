@@ -93,6 +93,26 @@ You may be prompted for the source image resolution, as well as the range of res
 
 ![When generation of tracking data is complete, the utility will save the ".fset" and ".fset2" files to disk alongside the .jpeg. Training is then complete.][NFT_example_genTexData_060]
 
+    Usage: ./artoolkitx_genTexData <filename>
+        -level=n
+             (n is an integer in range 0 (few) to 4 (many). Default 2.'
+        -sd_thresh=<sd_thresh>
+        -max_thresh=<max_thresh>
+        -min_thresh=<min_thresh>
+        -leveli=n
+             (n is an integer in range 0 (few) to 3 (many). Default 1.'
+        -feature_density=<feature_density>
+        -dpi=f: Override embedded JPEG DPI value.
+        -max_dpi=<max_dpi>
+        -min_dpi=<min_dpi>
+        -background
+             Run in background, i.e. as daemon detached from controlling terminal. (macOS and Linux only.)
+        -log=<path>
+        -loglevel=x
+             x is one of: DEBUG, INFO, WARN, ERROR. Default is INFO.
+        -exitcode=<path>
+        --help -h -?  Display this help
+
 #### Training Step 3: Testing the Dataset
 Once the image set and feature sets have been generated, you can use the `dispTexData` utility to examine the output of the training process.
 
@@ -101,6 +121,18 @@ By examining the output of `dispTexData`, you can immediately see a number of th
 -   Flat areas with no texture provide no features to track. You should use source material with plenty of edges and fine surface detail.
 -   Blurry areas (such as the blurry face at the bottom of the printed image) are also poor areas for tracking.
 -   Some areas with fine detail but low contrast will be quite "noisy", with a slight adjustment of the image size or other training parameters resulting in these features not being chosen.
+
+    Usage: ./artoolkitx_dispTexData [options] <filename>
+
+    Where <filename> is path to a JPEG or iset file.
+
+    Options:
+      -iset     Show image set.
+      -fset     Show fset features.
+      -fset3    Show fset3 features.
+      --version: Print artoolkitX version and exit.
+      -loglevel=l: Set the log level to l, where l is one of DEBUG INFO WARN ERROR.
+      -h -help --help: show this message
 
 ### Producing and Preparing the Final Hardcopy Image that is Recognized and Tracked
 Whether working from supplied printed material or a print from digital artwork, eventually the user needs an actual surface to hold in front of the camera to recognize and track the trained image.
