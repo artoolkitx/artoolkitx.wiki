@@ -8,7 +8,6 @@
 ## artoolkitX application programming interfaces (APIs)
 * [[artoolkitX API overview]]
 * [[artoolkitX C/C++ API reference|http://artoolkitx.github.io/artoolkitx/Documentation/APIReference/ARX/]]
-* [[artoolkitX Java API]]
 * [[artoolkitX Java API reference|http://artoolkitx.github.io/artoolkitx/Documentation/APIReference/ARXJ/]]
 * [[artoolkitX video module configuration reference]]
 
