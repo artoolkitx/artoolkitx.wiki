@@ -114,18 +114,18 @@ You may be prompted for the source image resolution, as well as the range of res
         --help -h -?  Display this help
 
 #### Training Step 3: Testing the Dataset
+
 Once the image set and feature sets have been generated, you can use the `dispTexData` utility to examine the output of the training process.
 
 By examining the output of `dispTexData`, you can immediately see a number of things about the image used:
-
 -   Flat areas with no texture provide no features to track. You should use source material with plenty of edges and fine surface detail.
 -   Blurry areas (such as the blurry face at the bottom of the printed image) are also poor areas for tracking.
 -   Some areas with fine detail but low contrast will be quite "noisy", with a slight adjustment of the image size or other training parameters resulting in these features not being chosen.
 
-    Usage: ./artoolkitx_dispTexData [options] <filename>
-
+    Usage: artoolkitx_dispTexData [options] <filename>
+    
     Where <filename> is path to a JPEG or iset file.
-
+    
     Options:
       -iset     Show image set.
       -fset     Show fset features.
@@ -135,6 +135,7 @@ By examining the output of `dispTexData`, you can immediately see a number of th
       -h -help --help: show this message
 
 ### Producing and Preparing the Final Hardcopy Image that is Recognized and Tracked
+
 Whether working from supplied printed material or a print from digital artwork, eventually the user needs an actual surface to hold in front of the camera to recognize and track the trained image.
 
 The soft-copy image is printed using a high-quality color printer, on low-gloss paper. It is important that the image surface is kept as flat as possible. Small amounts of curvature can be coped with by the tracker to some degree, but flat is best. Where possible, the print should be on or affixed to a physical prop that keeps it flat.
