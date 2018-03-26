@@ -37,3 +37,47 @@ In general, it is better to use the barcode type with the greatest possible Hamm
 An online marker generator allows complete customisation of barcode size, EDC type, and border width. It is available at http://au.gmented.com/app/marker/marker.php
 
 Pre-generated images of some of the 2D barcode marker types are included in the artoolkitX distribution in the folder `Documentation/Square marker pattern images`.
+
+# Testing barcode marker tracking using check_id
+
+The artoolkitX utility `check_id` is an easy to use utility for realtime examination of 2D barcode marker tracking. Open a command-line session window (on macOS / Linux, open a Terminal window, on Windows, choose "Run" from the Start menu, type "cmd"). On Linux / macOS, type ./artoolkitx_check_id. On Windows, type artoolkitx_check_id.exe
+
+You will see some output in your terminal, and a live camera window: ![check_id][check_id]
+
+Point the camera directly at your marker. If artoolkitX has identified the marker, it will outline it with red lines and display the numerical marker ID. If artoolkitX has identified a trapezoidal region on the screen that could be a marker but which did not pass one or more of the marker identification stages, it will be outlined in a different colour. Pressing the '?' key will bring up a colour key indicating at which processing stage the potential marker was rejected.
+
+Rotate the marker so that the corner of the square with the line extending into the middle is at the top-left corner of your marker, then press the left mouse button (for left-handed mouse users, this may be the configured primary mouse button). The image will be captured, and in your terminal window you will see the prompt Enter filename:
+
+There are more options that you can set (such as size of the marker border). Running the utility with the --help option will show the various command-line options for adjusting the default settings. The help text is reproduced here:
+
+    Usage: artoolkitx_check_id [options] [Multimarker config. file [Multimarker config. file 2]]
+    Options:
+      --vconf <video parameter for the camera>
+      --cpara <camera parameter file for the camera>
+      --pattRatio f: Specify the proportion of the marker width/height, occupied
+                 by the marker pattern. Range (0.0 - 1.0) (not inclusive).
+                 (I.e. 1.0 - 2*borderSize). Default value is 0.5.
+      --pattSize n: Specify the number of rows and columns in the pattern space
+                 for template (pictorial) markers.
+                 Default value 16 (required for compatibility with ARToolKit prior
+                 to version 5.2). Range is [16, 64] (inclusive).
+      --pattCountMax n: Specify the maximum number of template (pictorial) markers
+                 that may be loaded for use in a single matching pass.
+                 Default value 50. Must be > 0.
+      --borderSize f: DEPRECATED specify the width of the pattern border, as a
+                 percentage of the marker width. Range (0.0 - 0.5) (not inclusive).
+                 (I.e. (1.0 - pattRatio)/2). Default value is 0.25.
+      -border=f: Alternate syntax for --borderSize f.
+      --matrixCodeType k: specify the type of matrix code used, where k is one of:
+                 AR_MATRIX_CODE_3x3 AR_MATRIX_CODE_3x3_HAMMING63
+                 AR_MATRIX_CODE_3x3_PARITY65 AR_MATRIX_CODE_4x4
+                 AR_MATRIX_CODE_4x4_BCH_13_9_3 AR_MATRIX_CODE_4x4_BCH_13_5_5
+                 AR_MATRIX_CODE_5x5 AR_MATRIX_CODE_6x6 AR_MATRIX_CODE_GLOBAL_ID
+      --labelingMode AR_LABELING_BLACK_REGION|AR_LABELING_WHITE_REGION
+      --patternDetectionMode k: specify the pattern detection mode, where k is one
+                 of: AR_TEMPLATE_MATCHING_COLOR AR_TEMPLATE_MATCHING_MONO
+                 AR_MATRIX_CODE_DETECTION AR_TEMPLATE_MATCHING_COLOR_AND_MATRIX
+                 AR_TEMPLATE_MATCHING_MONO_AND_MATRIX
+      --version: Print artoolkitX version and exit.
+      -loglevel=l: Set the log level to l, where l is one of DEBUG INFO WARN ERROR.
+      -h -help --help: show this message
