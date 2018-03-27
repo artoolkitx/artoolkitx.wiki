@@ -46,7 +46,7 @@ You will see some output in your terminal, and a live camera window: ![check_id]
 
 Point the camera directly at your marker. If artoolkitX has identified the marker, it will outline it with red lines and display the numerical marker ID. If artoolkitX has identified a trapezoidal region on the screen that could be a marker but which did not pass one or more of the marker identification stages, it will be outlined in a different colour. Pressing the '?' key will bring up a colour key indicating at which processing stage the potential marker was rejected.
 
-![](images/check_id%20screenshot%20with%20sheet%20of%203x3 markers.png)
+![](images/check_id%20screenshot%20with%20sheet%20of%203x3%20markers.png)
 
 There are more options that you can set (such as size of the marker border). Running the utility with the --help option will show the various command-line options for adjusting the default settings. The help text is reproduced here:
 
