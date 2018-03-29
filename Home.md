@@ -8,7 +8,7 @@
 ## artoolkitX application programming interfaces (APIs)
 * [[artoolkitX API overview]]
 * [[artoolkitX C/C++ API reference|http://artoolkitx.github.io/artoolkitx/Documentation/APIReference/ARX/]]
-* [[artoolkitX Java API reference|http://artoolkitx.github.io/artoolkitx/Documentation/APIReference/ARXJ/]]
+* [[artoolkitX Java API reference|http://artoolkitx.github.io/artoolkitx/Source/ARXJ/ARXJProj/doc/]]
 * [[artoolkitX video module configuration reference]]
 
 ## Setting up the build environment for application development
