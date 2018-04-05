@@ -39,7 +39,7 @@ git clone https://github.com/opencv/opencv.git
 cd opencv
 mkdir build-raspbian
 cd build-raspbian
-cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=OFF -DBUILD_JAVA=OFF -DBUILD_PERF_TESTS=OFF -DBUILD_DOCS=OFF -DBUILD_EXAMPLES=OFF -DCMAKE_INSTALL_PREFIX=/usr/local
+cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=OFF -DBUILD_JAVA=OFF -DBUILD_PERF_TESTS=OFF -DBUILD_DOCS=OFF -DBUILD_EXAMPLES=OFF  '-DCMAKE_INSTALL_RPATH="$ORIGIN/../lib"'
 ```
 ## macOS
 ```
