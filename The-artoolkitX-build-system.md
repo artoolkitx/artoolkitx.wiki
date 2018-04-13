@@ -11,3 +11,10 @@ where _platform(s)_ is one or more of: `android`, `ios`, `linux`, `linux-raspbia
 Additionally, you can add the following parameters:
  * `--debug`: Does a debug build, rather than the default release build.
  * `examples`: Also compiles the examples for the specified platforms.
+
+# Complete list of Cmake options:
+Option | Type | Description
+--- | --- | ---
+CMAKE_BUILD_TYPE | STRING | A core CMake variable. artoolkitX supported variants include `Debug` and `Release`.
+GL_PREFER_EMBEDDED | BOOLEAN | When set, if both desktop and embedded OpenGL is available, embedded will be preferred.
+ARX_TARGET_PLATFORM_VARIANT | STRING | If set, appends a platform variant name to all platform source dependencies. E.g. If `ARX_TARGET_PLATFORM_LINUX` is set, and `ARX_TARGET_PLATFORM_VARIANT` equals `raspbian`, header files will be searched for in `depends/linux-raspbian/include`
