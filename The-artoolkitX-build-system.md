@@ -12,7 +12,10 @@ Additionally, you can add the following parameters:
  * `--debug`: Does a debug build, rather than the default release build.
  * `examples`: Also compiles the examples for the specified platforms.
 
-# Complete list of Cmake options:
+# Cmake options:
+
+If you use the build.sh script, these are set automatically. If you prefer to manually configure via cmake, these options can be set on the cmake command line by using cmakes's -D option. E.g. `cmake -DCMAKE_BUILD_TYPE=Debug`
+
 Option | Type | Description
 --- | --- | ---
 CMAKE_BUILD_TYPE | STRING | A core CMake variable. artoolkitX supported variants include `Debug` and `Release`.
