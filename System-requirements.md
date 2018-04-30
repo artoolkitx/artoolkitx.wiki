@@ -22,5 +22,48 @@ Recommended development environments:
 * Windows: Microsoft Visual Studio 2017
 
 Required OS components to run a built artoolkitX application:
-* Linux (Debian-based systems): libjpeg8, libgl1-mesa-glx, libc6, libcurl3, libsqlite3-0, zlib1g, libudev1, libv4l-0, libdc1394-22, libgl1-mesa-dev, libc6-dev, libsdl2-dev
-* Linux (RPM-based systems): libjpeg-turbo, mesa-libGL, glibc, libcurl, libsqlite3x, zlib, systemd, libv4l, libdc1394, mesa-libGL-devel, glibc-devel, zlib-devel, SDL2-devel
+* Linux (Debian-based systems):
+```
+libjpeg8
+libgl1-mesa-glx
+libc6
+libcurl3
+libsqlite3-0
+zlib1g
+libudev1
+libv4l-0
+libdc1394-22
+libgl1-mesa-dev
+libc6-dev
+libsdl2-dev
+libavcodec57
+libavformat57
+libswscale4
+libtiff5
+libpng16-16
+libjasper1
+libgtk2.0-0
+```
+* Linux (RPM-based systems):
+```
+libjpeg-turbo
+mesa-libGL
+glibc
+libcurl
+libsqlite3x
+zlib
+systemd
+libv4l
+libdc1394
+mesa-libGL-devel
+glibc-devel
+zlib-devel
+SDL2-devel
+libavcodec
+libavformat
+libswscale
+libtiff
+libpng
+libjasper
+libgtk2
+```
