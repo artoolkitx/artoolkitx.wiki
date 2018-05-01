@@ -21,7 +21,7 @@ Recommended development environments:
 * Linux: gcc 5.0 and later with libcpp 5.0 and later.
 * Windows: Microsoft Visual Studio 2017
 
-Required OS components to run a built artoolkitX application:
+Required OS components to build and run artoolkitX example applications:
 * Linux (Debian-based systems):
 ```
 libjpeg8
@@ -34,7 +34,6 @@ libudev1
 libv4l-0
 libdc1394-22
 libgl1-mesa-dev
-libc6-dev
 libsdl2-dev
 libavcodec57
 libavformat57
@@ -66,4 +65,22 @@ libtiff
 libpng
 libjasper
 libgtk2
+```
+* Linux (Raspbian for Raspberry Pi):
+```
+libjpeg8
+libc6
+libcurl3
+libsqlite3-0
+zlib1g
+libudev1
+libv4l-0
+libdc1394-22
+libavcodec57
+libavformat57
+libswscale4
+libtiff5
+libpng16-16
+libjasper1
+libgtk2.0-0
 ```
