@@ -32,3 +32,4 @@
 # Building artoolkitX from source
 * [[The artoolkitX build system]]
 * [[Building artoolkitX prerequisites]]
+* [[Known issues]]
