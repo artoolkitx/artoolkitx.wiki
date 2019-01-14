@@ -74,10 +74,10 @@ The marker's pattern size (the number of pixels sampled for the pattern) can be 
 If using large images, you may want to edit the definitions of the values for `AR_SQUARE_MAX`, `AR_CHAIN_MAX`, and `AR_PATT_NUM_MAX` (in `Source/ARX/AR/include/ARX/AR/config.h.in), and recompile artoolkitX. These influence memory use so are usually set to a conservative minimum.
 
 ### Tips for Best Results
-- The markers will work best if they're trained on the same camera that is used for the actual application. The camera should be [accurately calibrated][config_camera_calibration] prior to running mk_patt.
+- The markers will work best if they're trained on the same camera that is used for the actual application. The camera should be [accurately calibrated](config_camera_calibration) prior to running mk_patt.
 - Don't forget that markers can be color. Adding color to markers can enhance the AR application.
 - A common mistake is to try and use markers with too much fine detail in the pattern. By default, artoolkitX samples the pattern at only a resolution of 16x16 pixels, so if you're getting markers mistaken for each other or not recognized, check whether your markers appear similar to each other when the pattern graphic is scaled down to a 16x16 pixel image. 
 
-# Creating 2D-barcode (matrix) square markers
-
-# Creating multi-marker sets
+See also:
+[Creating and using square barcode markers](Creating-and-using-square-barcode-markers)
+[Creating and using multi-square-marker sets](Creating-and-using-multi-square-marker-sets)
