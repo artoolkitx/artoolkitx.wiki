@@ -69,7 +69,7 @@ artoolkitX is supplied with a multimarker example, in the form of a cube.
 
 ![Cube multimarker example](images/example_multimarker_cube.jpg)
 
-    PDF files you can print out for the marker set used in this example can be found in the files `Documentation/Square multi-marker set images/cube00-05-4x4_BCH_13_5_5-a4.pdf` or `Documentation/Square multi-marker set images/cube00-05-4x4_BCH_13_5_5-letter.pdf`. If you print on ISO A4 size, choose the PDF with "A4" in the name, or if you print on US Letter size paper, choose the PDF with "Letter" in the name.
+> PDF files you can print out for the marker set used in this example can be found in the files `Documentation/Square multi-marker set images/cube00-05-4x4_BCH_13_5_5-a4.pdf` or `Documentation/Square multi-marker set images/cube00-05-4x4_BCH_13_5_5-letter.pdf`. If you print on ISO A4 size, choose the PDF with "A4" in the name, or if you print on US Letter size paper, choose the PDF with "Letter" in the name.
 
 If we examine the first marker definition in the example multimarker set, we see these lines:
 <pre>
