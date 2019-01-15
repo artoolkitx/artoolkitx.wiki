@@ -1,9 +1,10 @@
-artoolkitX supports the use of two-dimensional (2D) barcode markers. These work on the same basic principle as pictorial square markers in that they are square with a solid border, but instead of the picture in the marker interior, feature a matrix grid of black and white squares. artoolkitX treats the squares in a matrix pattern as a 2D-barcode; each unique matrix pattern being associated with an predetermined identifier.
+artoolkitX supports the use of two-dimensional (2D) barcode markers. These work on the same basic principle as pictorial square markers in that they are square with a solid border, but rather than using a picture in the marker interior, they feature a matrix grid of black and white squares. artoolkitX treats the squares in a matrix pattern as a 2D-barcode; each unique matrix pattern being associated with an predetermined identifier.
 
 # Barcode markers offer superior performance and reduced identification error rates
 
 Identification of 2D barcode markers does not require the generation or loading of a pattern file. Instead the marker's ID is read directly from the barcode. This is computationally less costly than identifying a pattern-based marker.
-When using pattern markers, the interior of every black square in the image captured from the camera must be compared against every known marker pattern at all four possible orientations. For a handful of markers, this computation comes at small cost, but as the number of markers in use in a single tracker rises to 20 or 100; the cost becomes significant. Additionally, pattern based markers are more likely to be confused by the tracker when there are a large number of markers (since there is a lower degree of uniqueness within the set of markers), leading to markers being misrepresented as each other.
+
+When using pattern markers, the interior of every black square in the image captured from the camera must be compared against every loaded marker pattern at all four possible orientations. For a handful of markers, this computation comes at small cost, but as the number of markers in use in a single tracker rises into the tens or hundreds then the cost becomes significant. Additionally, pattern based markers are more likely to be confused by the tracker when there are a large number of markers loaded (since there is a lower degree of uniqueness within the set of markers), leading to markers being misrecognised as each other.
 
 2D barcode markers can incorporate error detection and correction (EDC) in the pattern, so that when a marker is found in the video frame, it is possible to identify *which* marker it is with a high degree of confidence. This makes 2D barcodes with EDC a very good choice for tracking when a large numbers of markers must be able to be reliably identified.
 
@@ -40,7 +41,7 @@ Pre-generated images of some of the 2D barcode marker types are included in the 
 
 # Testing barcode marker tracking using check_id
 
-The artoolkitX utility `check_id` is an easy to use utility for realtime examination of 2D barcode marker tracking. Open a command-line session window (on macOS / Linux, open a Terminal window, on Windows, choose "Run" from the Start menu, type "cmd"). On Linux / macOS, type ./artoolkitx_check_id. On Windows, type artoolkitx_check_id.exe
+The artoolkitX utility `artoolkitx_check_id` is an easy to use utility for realtime examination of 2D barcode marker tracking. Open a command-line session window (on macOS / Linux, open a Terminal window, on Windows, choose "Run" from the Start menu, type "cmd"). On Linux / macOS, type ./artoolkitx_check_id. On Windows, type artoolkitx_check_id.exe
 
 You will see some output in your terminal, and a live camera window: ![check_id][check_id]
 
