@@ -21,3 +21,5 @@ Option | Type | Description
 CMAKE_BUILD_TYPE | STRING | A core CMake variable. artoolkitX supported variants include `Debug` and `Release`.
 GL_PREFER_EMBEDDED | BOOLEAN | When set, if both desktop and embedded OpenGL is available, embedded will be preferred.
 ARX_TARGET_PLATFORM_VARIANT | STRING | If set, appends a platform variant name to all platform source dependencies. E.g. If `ARX_TARGET_PLATFORM_LINUX` is set, and `ARX_TARGET_PLATFORM_VARIANT` equals `raspbian`, header files will be searched for in `depends/linux-raspbian/include`
+ARX_TARGET_DEVICE_RASPBERRY_PI_2_MODEL_B | BOOLEAN | When set, if building for Raspbian, the SDK will be built for minimum ARM architecture of ARMv7a with NEON/VPF4 (and without support for Raspberry Pi Model B/Zero/Zero W/Compute Module).
+ARX_TARGET_DEVICE_RASPBERRY_PI_3 | BOOLEAN | When set, if building for Raspbian, the SDK will be built for minimum ARM architecture of ARMv8a (64-bit) with NEON/VPF4 (and without support for Raspberry Pi Model B/2 Model B/Zero/Zero W/Compute Module).
