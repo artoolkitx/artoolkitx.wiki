@@ -1,3 +1,46 @@
+# System libraries
+
+The following system packages are required, and you will be prompted by build.sh to install them if they can't be found when the build is started.
+
+## Linux (Debian)
+    cmake
+    libjpeg-dev
+    libgl1-mesa-dev
+    libsdl2-dev
+    libudev-dev
+    libv4l-dev
+    libdc1394-22-dev
+    libgstreamer1.0-dev
+    libsqlite3-dev
+    libcurl4-openssl-dev
+    libssl-dev
+
+## Linux (Fedora)
+    gcc
+    gcc-c++
+    make
+    cmake
+    libjpeg-turbo-devel
+    mesa-libGL-devel
+    libSDL2-devel
+    systemd-devel
+    libv4l-devel
+    libdc1394-devel
+    gstreamer1-devel
+    libsqlite3x-devel
+    libcurl-devel
+    libopenssl-devel
+## Linux (Raspbian)
+    build-essential
+    cmake
+    libjpeg-dev
+    libraspberrypi-dev
+    libudev-dev
+    libv4l-dev
+    libdc1394-22-dev
+    libsqlite3-dev
+    libcurl4-openssl-dev
+
 # libjpeg
 # libcurl
 # OpenCV
@@ -14,7 +57,7 @@ These are the OpenCV libraries required:
     opencv_video
     opencv_videoio
 
-## Linux
+## Linux (Debian)
 ```
 sudo apt-get install build-essential cmake git pkg-config
 sudo apt-get install libgtk2.0-dev libavcodec-dev libavformat-dev libswscale-dev
