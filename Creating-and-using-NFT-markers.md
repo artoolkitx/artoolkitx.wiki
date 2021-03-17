@@ -37,12 +37,21 @@ The NFT tracker works by looking for a known feature points defined by a dataset
 
 Care must be taken to ensure that the image supplied to the training tools is not too big (wasteful of memory, disk and CPU during tracking) and not too small (of insufficient detail to allow tracking when the camera is close to the image). Whether starting from a pre-existing print, or a soft-copy image, the considerations for resolution and target size are the same:
 
-1.  What is the physical size of the printed material? I.e., what is the width and height in inches or millimeters? Measure this accurately with a ruler. Common paper sizes include A4 (210mm x 297mm) and US Letter (8.5 inches x 11.0 inches, or 215.9mm x 279.4mm). ![Measuring the size with a millimeter rule. Measure the part that corresponds exactly to your source image. Don't include the border.][NFT_example_KPM_measuring_image_with_rule]
+1.  What is the physical size of the printed material? I.e., what is the width and height in inches or millimeters? Measure this accurately with a ruler. Common paper sizes include A4 (210mm x 297mm) and US Letter (8.5 inches x 11.0 inches, or 215.9mm x 279.4mm).
+
+ Measuring the size with a millimeter rule. Measure the part that corresponds exactly to your source image. Don't include the border.
+
+ ![](images/NFT_example_KPM_measuring_image_with_rule.jpg)
+ 
 2.  When NFT tracking, how close to the camera will the printed image be when in use? This relates to the required *resolution*, commonly expressed as pixels or dots per inch (DPI). Most laser printers produce 300 dpi black and white images, while color printers usually use a dot-screen at 150 dpi (although they may advertise higher resolutions, almost all use a 150 dpi resolution). To help answer the resolution question, use the `checkResolution` tool supplied with artoolkitX. Once you have determined the maximum resolution required, return to this page.
 
-For example, borderless A4 at 150 dpi is 1240 pixels wide and 1754 pixels tall. Borderless US Letter at 150 dpi is 1275 pixels wide and 1650 pixels tall. If producing from digital artwork at 1:1 scale, you can use image size from that artwork. ![Example here is from Adobe Photoshop.][NFT_example_KPM_image_size_photoshop]
+ For example, borderless A4 at 150 dpi is 1240 pixels wide and 1754 pixels tall. Borderless US Letter at 150 dpi is 1275 pixels wide and 1650 pixels tall. If producing from digital artwork at 1:1 scale, you can use image size from that artwork.
 
-If the measurements are in millimeters, you can convert to inches by dividing by 25.4 millimeters per inch: `inches = millimeters / 25.4 millimeters per inch`
+ Example here is from Adobe Photoshop.
+ 
+ ![](images/NFT_example_KPM_image_size_photoshop.jpg)
+
+ If the measurements are in millimeters, you can convert to inches by dividing by 25.4 millimeters per inch: `inches = millimeters / 25.4 millimeters per inch`
 
 #### Using a Hardcopy Image Source
 In many cases, it may be simplest to start with a hardcopy image of the surface to be tracked. Further considerations for starting with a hardcopy image:
@@ -90,21 +99,32 @@ The same NFT dataset generation tools are shared between all supported artoolkit
 
 After setting any required video configuration, launch the genTexData tool:
 
-![Launch the program from a terminal window, supplying the name of the input JPEG file as the parameter.][NFT_example_genTexData_010]
+Launch the program from a terminal window, supplying the name of the input JPEG file as the parameter.
 
-![You can specify how selective the training algorithms should be in rejecting candidate tracking features.][NFT_example_genTexData_020]
+![](images/NFT_example_genTexData_010.png)
+
+you can specify how selective the training algorithms should be in rejecting candidate tracking features.
+
+![](images/NFT_example_genTexData_020.png)
 
 In the first step, the source image is resampled at multiple resolutions, generating an image set (.iset) file. This contains raw image data that will be loaded into the app at runtime for tracking.
 
 You may be prompted for the source image resolution, as well as the range of resolutions you wish to use for tracking. (See the preceding section for advice on how to choose a good set of resolutions to use.) Enter the minimum and maximum resolutions at the terminal prompt. You can enter decimal values (numbers with a '.'). These values can also be manually specified on the command line. (See the list of command line options below.)
 
-![The utility will load the JPEG and read its size and expected printed resolution. If no resolution value is embedded, you will be prompted to supply the resolution.][NFT_example_genTexData_030]
+The utility will load the JPEG and read its size and expected printed resolution. If no resolution value is embedded, you will be prompted to supply the resolution.
 
-![Specify the minimum and maximum resolution values for tracking. A suitable image set will then be automatically generated from this range, and saved to disk with the suffix".iset".][NFT_example_genTexData_040]
+![](images/NFT_example_genTexData_030.png)
 
-![The utility begins to generate tracking data. This procedure may take some time, even on a fast CPU.][NFT_example_genTexData_050]
+![Specify the minimum and maximum resolution values for tracking. A suitable image set will then be automatically generated from this range, and saved to disk with the suffix".iset".
+![](images/NFT_example_genTexData_040.png)
 
-![When generation of tracking data is complete, the utility will save the ".fset" and ".fset2" files to disk alongside the .jpeg. Training is then complete.][NFT_example_genTexData_060]
+The utility begins to generate tracking data. This procedure may take some time, even on a fast CPU.
+
+![](images/NFT_example_genTexData_050.png)
+
+When generation of tracking data is complete, the utility will save the ".fset" and ".fset2" files to disk alongside the .jpeg. Training is then complete.
+
+![](NFT_example_genTexData_060.png)
 
     Usage: ./artoolkitx_genTexData <filename>
         -level=n
@@ -153,7 +173,9 @@ Whether working from supplied printed material or a print from digital artwork, 
 
 The soft-copy image is printed using a high-quality color printer, on low-gloss paper. It is important that the image surface is kept as flat as possible. Small amounts of curvature can be coped with by the tracker to some degree, but flat is best. Where possible, the print should be on or affixed to a physical prop that keeps it flat.
 
-![Glue printed pages to a flat surface using a dry glue. Take care not to distort the printed paper when affixing.][Glueing_marker_to_backing_board]
+Glue printed pages to a flat surface using a dry glue. Take care not to distort the printed paper when affixing.
+
+![](images/glueing_marker_to_backing_board.jpg)
 
 For Example: If you were printing a label to be attached to a product, the label should be applied to a flat area of the product. The curved surface of a bottle or can would not be suitable, and alternatives could include the packaging holding the bottle or can, or on a flat label or tag attached to the product. If mounting in a book, surfaces should be printed on heavy card and bound with board-book, ring or spiral binding. If used as an unbound card, affix to the card with a dry glue (e.g. a glue stick or an industrial dry adhesive).
 
