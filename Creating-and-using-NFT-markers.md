@@ -9,7 +9,7 @@ This image shows a block diagram of the functionality:
 ![NFT tracker block diagram](images/nft_block_diagram.png)
 
 For more detail on the specific algorithmic basis of the tracking, please see:
-[Natural Point Feature Tracking of a textured plane/ A Real Time Augmented Reality Application - Florent Vial - 2003](../docs/Natural%20Point%20Feature%20Tracking%20of%20a%20textured%20plane%2F%20A%20Real%20Time%20Augmented%20Reality%20Application%20-%20Florent%20Vial%20-%202003.pdf)
+[Natural Point Feature Tracking of a textured plane - A Real Time Augmented Reality Application - Florent Vial - 2003](docs/Natural%20Point%20Feature%20Tracking%20of%20a%20textured%20plane%20-%20A%20Real%20Time%20Augmented%20Reality%20Application%20-%20Florent%20Vial%20-%202003.pdf)
 
 # Training the artoolkitX Natural Feature Tracker (NFT) to Recognize and Track an Image
 
