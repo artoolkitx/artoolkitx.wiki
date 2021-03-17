@@ -115,7 +115,8 @@ The utility will load the JPEG and read its size and expected printed resolution
 
 ![](images/nft_example_gentexdata_030.png)
 
-![Specify the minimum and maximum resolution values for tracking. A suitable image set will then be automatically generated from this range, and saved to disk with the suffix".iset".
+Specify the minimum and maximum resolution values for tracking. A suitable image set will then be automatically generated from this range, and saved to disk with the suffix".iset".
+
 ![](images/nft_example_gentexdata_040.png)
 
 The utility begins to generate tracking data. This procedure may take some time, even on a fast CPU.
