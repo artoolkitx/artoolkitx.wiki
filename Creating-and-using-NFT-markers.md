@@ -1,3 +1,16 @@
+_This page refers to the original "NFT" marker type. The NFT tracker, while still functional, has been superseded by a newer texture tracker which provides the "2D" marker type, i.e. it tracks two-dimensional textured images without requiring images to be "trained" in advance. You can find more information on the newer tracker on the page [[Creating and using 2D Markers (Beta)]]_
+
+# About the artoolkitX Natural Feature Tracker (NFT)
+
+Tracking of the natural features of a textured plane was first introduced in ARToolKit version 4.0 in 2007. Since then, a number of improvements have been made, but the basic principles of artoolkitX's NFT module are similar to the original version. Two different modules work in concert; libKPM provides key-point matching using FREAK features, to identify the image being tracked from a set of known images, and to generate an initial pose. Then libAR2 provides template matching on a saved set of multi-resolution image templates. When tracking is lost, the system reverts to key-point matching.
+
+This image shows a block diagram of the functionality:
+
+![NFT tracker block diagram](images/nft_block_diagram.png)
+
+For more detail on the specific algorithmic basis of the tracking, please see:
+[Natural Point Feature Tracking of a textured plane/ A Real Time Augmented Reality Application - Florent Vial - 2003](../docs/Natural%20Point%20Feature%20Tracking%20of%20a%20textured%20plane%2F%20A%20Real%20Time%20Augmented%20Reality%20Application%20-%20Florent%20Vial%20-%202003.pdf)
+
 # Training the artoolkitX Natural Feature Tracker (NFT) to Recognize and Track an Image
 
 The artoolkitX NFT tracker is able to recognize and track natural features of photos and documents, specifically, **planar textured surfaces**. However, to accomplish this, the tracker requires that the visual appearance of the surface is known in advance. Thus,  the system has to be *trained* with a surface in advance to recognize and track the surface. The output of this training is a set of data that can be used for realtime tracking in applications using artoolkitX.
