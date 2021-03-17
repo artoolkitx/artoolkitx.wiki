@@ -41,7 +41,7 @@ Care must be taken to ensure that the image supplied to the training tools is no
 
  Measuring the size with a millimeter rule. Measure the part that corresponds exactly to your source image. Don't include the border.
 
- ![](images/NFT_example_KPM_measuring_image_with_rule.jpg)
+ ![](images/nft_example_kpm_measuring_image_with_rule.jpg)
  
 2.  When NFT tracking, how close to the camera will the printed image be when in use? This relates to the required *resolution*, commonly expressed as pixels or dots per inch (DPI). Most laser printers produce 300 dpi black and white images, while color printers usually use a dot-screen at 150 dpi (although they may advertise higher resolutions, almost all use a 150 dpi resolution). To help answer the resolution question, use the `checkResolution` tool supplied with artoolkitX. Once you have determined the maximum resolution required, return to this page.
 
@@ -49,7 +49,7 @@ Care must be taken to ensure that the image supplied to the training tools is no
 
  Example here is from Adobe Photoshop.
  
- ![](images/NFT_example_KPM_image_size_photoshop.jpg)
+ ![](images/nft_example_kpm_image_size_photoshop.jpg)
 
  If the measurements are in millimeters, you can convert to inches by dividing by 25.4 millimeters per inch: `inches = millimeters / 25.4 millimeters per inch`
 
@@ -101,11 +101,11 @@ After setting any required video configuration, launch the genTexData tool:
 
 Launch the program from a terminal window, supplying the name of the input JPEG file as the parameter.
 
-![](images/NFT_example_genTexData_010.png)
+![](images/nft_example_gentexdata_010.png)
 
 you can specify how selective the training algorithms should be in rejecting candidate tracking features.
 
-![](images/NFT_example_genTexData_020.png)
+![](images/nft_example_gentexdata_020.png)
 
 In the first step, the source image is resampled at multiple resolutions, generating an image set (.iset) file. This contains raw image data that will be loaded into the app at runtime for tracking.
 
@@ -113,18 +113,18 @@ You may be prompted for the source image resolution, as well as the range of res
 
 The utility will load the JPEG and read its size and expected printed resolution. If no resolution value is embedded, you will be prompted to supply the resolution.
 
-![](images/NFT_example_genTexData_030.png)
+![](images/nft_example_gentexdata_030.png)
 
 ![Specify the minimum and maximum resolution values for tracking. A suitable image set will then be automatically generated from this range, and saved to disk with the suffix".iset".
-![](images/NFT_example_genTexData_040.png)
+![](images/nft_example_gentexdata_040.png)
 
 The utility begins to generate tracking data. This procedure may take some time, even on a fast CPU.
 
-![](images/NFT_example_genTexData_050.png)
+![](images/nft_example_gentexdata_050.png)
 
 When generation of tracking data is complete, the utility will save the ".fset" and ".fset2" files to disk alongside the .jpeg. Training is then complete.
 
-![](NFT_example_genTexData_060.png)
+![](images/nft_example_gentexdata_060.png)
 
     Usage: ./artoolkitx_genTexData <filename>
         -level=n
