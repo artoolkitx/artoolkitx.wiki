@@ -155,7 +155,7 @@ By examining the output of `dispTexData`, you can immediately see a number of th
 -   Flat areas with no texture provide no features to track. You should use source material with plenty of edges and fine surface detail.
 -   Blurry areas (such as the blurry face at the bottom of the printed image) are also poor areas for tracking.
 -   Some areas with fine detail but low contrast will be quite "noisy", with a slight adjustment of the image size or other training parameters resulting in these features not being chosen.
-
+```
     Usage: artoolkitx_dispTexData [options] <filename>
     
     Where <filename> is path to a JPEG or iset file.
@@ -167,7 +167,7 @@ By examining the output of `dispTexData`, you can immediately see a number of th
       --version: Print artoolkitX version and exit.
       -loglevel=l: Set the log level to l, where l is one of DEBUG INFO WARN ERROR.
       -h -help --help: show this message
-
+```
 ### Producing and Preparing the Final Hardcopy Image that is Recognized and Tracked
 
 Whether working from supplied printed material or a print from digital artwork, eventually the user needs an actual surface to hold in front of the camera to recognize and track the trained image.
