@@ -5,11 +5,11 @@ The following system packages are required, and you will be prompted by build.sh
 ## Linux (Debian)
     cmake
     libjpeg-dev
-    libgl1-mesa-dev
+    libgl-dev
     libsdl2-dev
     libudev-dev
     libv4l-dev
-    libdc1394-22-dev
+    libdc1394-dev
     libgstreamer1.0-dev
     libsqlite3-dev
     libcurl4-openssl-dev
@@ -51,17 +51,14 @@ These are the OpenCV libraries required:
     opencv_core
     opencv_features2d
     opencv_flann
-    opencv_highgui
-    opencv_imgcodecs
     opencv_imgproc
     opencv_video
-    opencv_videoio
 
 ## Linux (Debian)
 ```
 sudo apt-get install build-essential cmake git pkg-config
 sudo apt-get install libgtk2.0-dev libavcodec-dev libavformat-dev libswscale-dev
-sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev
+sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-dev
 git clone https://github.com/opencv/opencv
 cd opencv
 mkdir build-linux
