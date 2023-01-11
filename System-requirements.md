@@ -2,7 +2,7 @@
 
 artoolkitX v1.0 supports the following platforms:
 * iOS v8.0 and later
-* Android v5.0 and later
+* Android v5.1 (API 23) and later
 * macOS v10.9 and later
 * Linux v2.6 and later
 * Windows 7 and later
@@ -11,31 +11,31 @@ artoolkitX v1.0 supports the following platforms:
 Supported architectures for each platform:
 * iOS: armv7, armv7s, arm64
 * Android: armeabi-v7a, x86, arm64-v8a, x86_64
-* macOS: x86_64
+* macOS: x86_64, arm64
 * Linux: x86_64
 * Windows: x86_64
 * Raspbian Linux: armhf
 
 Recommended development environments:
-* iOS: Xcode 9.0 on macOS 10.13 or later
-* Android: Android Studio v3.0 with Android NDK r16 or later
-* macOS: Xcode 9.0 on macOS 10.13 or later
+* iOS: Xcode 14.0 on macOS 12.6 or later
+* Android: Android Studio 2021 with Android NDK r21 or later
+* macOS: Xcode 14.0 on macOS 12.6 or later
 * Linux/Raspbian Linux: gcc 5.0 and later with libcpp 5.0 and later.
-* Windows: Microsoft Visual Studio 2017
+* Windows: Microsoft Visual Studio 2019
 
 Required OS components to build and run artoolkitX example applications:
 * Linux (Debian-based systems):
 ```
 libjpeg8
-libgl1-mesa-glx
+libgl
 libc6
 libcurl3
 libsqlite3-0
 zlib1g
 libudev1
 libv4l-0
-libdc1394-22
-libgl1-mesa-dev
+libdc1394
+libgl-dev
 libsdl2-dev
 libavcodec57
 libavformat57
