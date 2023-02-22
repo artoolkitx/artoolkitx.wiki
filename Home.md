@@ -33,4 +33,5 @@
 # Building artoolkitX from source
 * [[The artoolkitX build system]]
 * [[Building artoolkitX prerequisites]]
+* [[Adjusting Android examples to use ARXJ from source]]
 * [[Known issues]]
