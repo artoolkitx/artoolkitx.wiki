@@ -23,11 +23,11 @@
 - [[Android connection points | Android connection points]]
 
 # artoolkitX development tasks
+- [[Creating and using 2D Markers (Beta)]]
 - [[Creating and using square pictorial markers]]
 - [[Creating and using square barcode markers]]
 - [[Creating and using multi-square-marker sets]]
-- [[Creating and using NFT markers]]
-- [[Creating and using 2D Markers (Beta)]]
+- [[Creating and using legacy planar natural feature tracking (NFT) markers]]
 - [[Using the artoolkitX distributed camera calibration system]]
 
 # Building artoolkitX from source
