@@ -170,9 +170,12 @@ The Android video plugin is available on Android devices. As of version 1.1.0, n
 | -width=_N_   | specifies desired width of image. |  None specified  |  4.x |     |
 | -height=_N_   | specifies desired height of image. |  None specified  |  4.x |     |
 | -position=(rear\|back\|front\|external)   | choose between rear/back, front-mounted, or external camera (where available). |  'rear', unless -source is specified  |  v1.1.0 |     |
-| -cachedir=_/path/to/cache_  | Specifies the path in which to look for/store camera parameter cache files. |  current working directory  |  v1.1.0 |     |
 | -format=[0\|RGBA]  | Specifies the pixel format for output images. 0=use system default. RGBA=output RGBA, including conversion if necessary. | 0 | v1.1.0 |     |
 | -prefer=(any\|exact\|closestsameaspect\| closestpixelcount\|sameaspect\| largestwithmaximum\|smallestwithminimum\| largest\|smallest)  | indiciate video stream size preference. Used alongside -width and -height. |  any  |  v1.1.0 |     |
+| -cachedir=*pathname* or -cachedir="*pathname*"             | Specify a directory in which to look for the camera calibration database cache `cparam_cache.db`.                                                                                                                                                                                                                                           | Uses default app cache directory |  |  |
+| -cacheinitdir=*pathname* or -cacheinitdir="*pathname*"             | Specify a directory in which to look for the initial (i.e. default) camera calibration database `cparam_cache_init.db`.                                                                                                                                                                                                                                         | Uses default app bundle resources directory |  |  |
+| -csdu=*X*             | Specify the download URL for the camera calibration database server.                                                                                                                                                                                                                                           |                |  |  |
+| -csat=*X*             | Specify the authentication token for the camera calibration database server.                                                                                                                                                                                                                                          |                |  |  |
 
 ### AR\_VIDEO\_MODULE\_WINDOWS\_MEDIA\_FOUNDATION
 
