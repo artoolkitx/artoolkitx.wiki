@@ -158,6 +158,22 @@ It can operate in either two modes; either acquiring live video from a camera on
 | -[no]flipv                               | Flip movie frame vertically.                                                                                                                                                                                                                                                                                                                                                     | -noflipv               | 4.5.5 (release 4.0) |               |
 | -pixelformat=*cccc*                      | Ignored unless -offscreen is also passed, requests return of movie frames with pixels in format cccc, where cccc is either a numeric pixel format number or a valid 4-character-code for a pixel format. The following values are supported: 32, BGRA, RGBA, ABGR, 24, 24BG, 2vuy, yuvs. (See http://developer.apple.com/quicktime/icefloe/dispatch020.html)                     | BGRA                   | 4.5.5 (release 4.0) |               |
 
+### AR\_VIDEO\_MODULE\_ANDROID
+The Android video plugin is available on Android devices. As of version 1.1.0, native camera access is supported without requiring the use of any Java-based code.
+
+| video config string | usage notes | Default value | Avail.: (1) | Unavail.: (2) |
+|------------------|---------------------|---------------------|---------------------|---------------------|
+| -module=Android  | Select this device for use. |  | 4.x |     |
+| -[no]native    | Select native video access, or in no-native mode, require use of legacy Java/JNI interface via arwVideoPush* functions. | -nonative  | v1.1.0 |    |
+| -uid=_X_    | Choose input with UID X. |    |  v1.1.0 |     |
+| -source=_N_    | Acquire video from connected source device with index N. When -position is not default, index is into list of devices at that position. |  0  |  v1.1.0 |     |
+| -width=_N_   | specifies desired width of image. |  None specified  |  4.x |     |
+| -height=_N_   | specifies desired height of image. |  None specified  |  4.x |     |
+| -position=(rear\|back\|front\|external)   | choose between rear/back, front-mounted, or external camera (where available). |  'rear', unless -source is specified  |  v1.1.0 |     |
+| -cachedir=_/path/to/cache_  | Specifies the path in which to look for/store camera parameter cache files. |  current working directory  |  v1.1.0 |     |
+| -format=[0\|RGBA]  | Specifies the pixel format for output images. 0=use system default. RGBA=output RGBA, including conversion if necessary. | 0 | v1.1.0 |     |
+| -prefer=(any\|exact\|closestsameaspect\| closestpixelcount\|sameaspect\| largestwithmaximum\|smallestwithminimum\| largest\|smallest)  | indiciate video stream size preference. Used alongside -width and -height. |  any  |  v1.1.0 |     |
+
 ### AR\_VIDEO\_MODULE\_WINDOWS\_MEDIA\_FOUNDATION
 
 | video config string | usage notes | Default value | Avail.: (1) | Unavail.: (2) |
