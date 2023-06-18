@@ -18,6 +18,9 @@
 * [[Setting up for developing an artoolkitX for Linux app]]
 * [[Setting up for developing an artoolkitX for Windows app]]
 
+## Development tasks
+* [[Using stereo video capture]]
+
 # The artoolkitX architecture
 - [[Overview | Architecture overview]]
 - [[Android connection points | Android connection points]]
