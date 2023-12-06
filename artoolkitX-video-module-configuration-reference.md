@@ -40,6 +40,7 @@ This table lists the capture sources available on each platform. _Note: If you h
 | Android                                           | Android video input               | ARVIDEO\_INPUT\_ANDROID                                                           | -module=Android                                   | 1.0         |               |
 | Windows                                           | Media Foundation                  | ARVIDEO\_INPUT\_WINDOWS\_MEDIA\_FOUNDATION                                        | -module=WinMF                                     | 1.0         |               |
 | Windows Store (Windows 8.1 and Windows Phone 8.1) | Windows Media Capture             | ARVIDEO\_INPUT\_WINDOWS\_MEDIA\_CAPTURE                                           | -module=WinMC                                     | 1.0         |               |
+| All.                                              | External video input              | ARVIDEO\_INPUT\_EXTERNAL                                           | -module=External                                  | 1.1.10      |               |
 
 (1): First version of artoolkitX in which this capture source became available.
 (2): Version(s) of artoolkitX in which this source is/was unavailable or unusable.
@@ -206,6 +207,21 @@ The Android video plugin is available on Android devices. As of version 1.1.0, n
 | -height=*h*         | Request video format of height h pixels                                                                                                                                                                                                                                                                                                                        | Default frame height  | 5.1.7       |               |
 | -flipV              | Flip image vertically.                                                                                                                                                                                                                                                                                                                                         | -noFlipV              | 5.1.7       |               |
 | -noFlipV            | Override a previous -flipV option and do not flip image vertically.                                                                                                                                                                                                                                                                                            | -noFlipV              | 5.1.7       |               |
+
+### AR\_VIDEO\_MODULE\_EXTERNAL
+
+| video config string | usage notes                                                                                                                   | Default value                   | Avail.: (1) | Unavail.: (2) |
+|---------------------|-------------------------------------------------------------------------------------------------------------------------------|---------------------------------|-------------|---------------|
+| -module=External       | Select this device for use.                                                                                                   |                                 | 1.1.0         |               |
+| -format=[0\|RGBA]           | Specifies the pixel format for output images. 0=use system default. RGBA=output RGBA, including conversion if necessary. | 0                            | 1.1.0   |        |
+| -nocopy       | Don't copy frames, but instead hold a reference to the frame data. The caller must keep the frame data valid until the release callback is called, or capture is stopped.| -copy  | 1.1.0         |               |
+| -deviceid=*string*<br>-deviceid=*"string with whitespace"* |  Override device ID used for camera parameters search, on platforms where cparamSearch is available.|   |  1.1.0         |               |
+| -cachedir=*pathname* or -cachedir="*pathname*"             | Specify a directory in which to look for the camera calibration database cache `cparam_cache.db`.                                                                                                                                                                                                                                           | Uses default app cache directory |  1.1.0  |  |
+| -cacheinitdir=*pathname* or -cacheinitdir="*pathname*"             | Specify a directory in which to look for the initial (i.e. default) camera calibration database `cparam_cache_init.db`.                                                                                                                                                                                                                                         | Uses default app bundle resources directory |  1.1.0 |  |
+| -csdu=*X*             | Specify the download URL for the camera calibration database server.                                                                                                                                                                                                                                           |                |  1.1.0 |  |
+| -csat=*X*             | Specify the authentication token for the camera calibration database server.                                                                                                                                                                                                                                          |                |  1.1.0  |  |
+
+
 
 [libarvideo]: TODO
 [general_environment_variables]: TODO
