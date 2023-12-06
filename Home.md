@@ -38,3 +38,6 @@
 * [[Building artoolkitX prerequisites]]
 * [[Adjusting Android examples to use ARXJ from source]]
 * [[Known issues]]
+
+# Information for artoolkitX project maintainers.
+* [[artoolkitX release process]]
