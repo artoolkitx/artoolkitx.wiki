@@ -124,3 +124,11 @@ mv build-ios/opencv2.framework/opencv2 .
 lipo opencv2 -remove i386 -remove x86_64 -output build-ios/opencv2.framework/opencv2
 rm opencv2
 ```
+## Emscripten build
+
+```
+git clone https://github.com/opencv/opencv
+cd opencv
+mkdir build-emscripten && cd build-emscripten
+../platforms/js/build_js.py --emscripten_dir "$EMSDK/upstream/emscripten" --simd --build_wasm .
+```
