@@ -129,6 +129,9 @@ rm opencv2
 ```
 git clone https://github.com/opencv/opencv
 cd opencv
+git checkout 4.x
+emsdk install 3.1.38
 mkdir build-emscripten && cd build-emscripten
-../platforms/js/build_js.py --emscripten_dir "$EMSDK/upstream/emscripten" --simd --build_wasm .
+python3 ../platforms/js/build_js.py --emscripten_dir "$EMSDK/upstream/emscripten" --threads --simd --build_wasm --build_flags="-fwasm-exceptions -mbulk-memory -mnontrapping-fptoint -msse4.2 -sWASM_BIGINT -sSUPPORT_LONGJMP=wasm" .
+make install DESTDIR=install
 ```
