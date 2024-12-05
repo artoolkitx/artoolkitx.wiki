@@ -2,7 +2,7 @@ artoolkitX has a number of application programming interfaces (APIs). This page 
 
 The main APIs are:
 * The primary high-level API in artoolkitX is a C++ exposed by the ARX library. Add `#include <ARX/ARController.h>` to your C++ source.
-* A full-featured simplified C API is also available to the ARX library. Add `#include <ARX/ARX_c.h>` to your C/C++ source.
+* A full-featured simplified C API wrapper is also available to the ARX library. Add `#include <ARX/ARX_c.h>` to your C/C++ source.
 * A Java API is exposed in the ARXJ project. It is implemented via a JNI interface to libARX.
 * A C# API is exposed in artoolkitX for Unity. It is implemented via a P/Invoke interface to libARX.
 
