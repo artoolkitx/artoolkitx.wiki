@@ -11,6 +11,7 @@ where _platform(s)_ is one or more of: `android`, `ios`, `linux`, `linux-raspbia
 Additionally, you can add the following parameters:
  * `--debug`: Does a debug build, rather than the default release build.
  * `examples`: Also compiles the examples for the specified platforms.
+ * `docs`: Also builds the API documentation from source.
 
 # Cmake options:
 
